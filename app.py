@@ -4,7 +4,7 @@ import os
 import json
 import pandas as pd
 from datetime import datetime
-
+st.set_page_config(page_title="My Health App", page_icon="💪", layout="centered")
 # --- FILE SETUP ---
 PROFILE_FILE = "user_profile.json"
 PROGRESS_FILE = "my_progress.csv"
@@ -122,3 +122,4 @@ else:
                 
         except Exception as e:
             st.error(f"Error loading graph: {e}")
+
